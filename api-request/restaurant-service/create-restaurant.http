@@ -1,0 +1,16 @@
+### GET request to example server
+POST http://localhost:8080/api/restaurant/create
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "name" : "Hitchki Thela",
+  "address": "Shop No. 6, Ground Floor Singh Market, Front Of Indira Place Main Rd Hinoo, Shukla Colony, Ranchi, Jharkhand 834002",
+  "city": "RANCHI",
+  "description": "Best Chicken Momo's in Ranchi"
+
+
+}
+
+
+###

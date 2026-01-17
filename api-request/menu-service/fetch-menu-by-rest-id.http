@@ -1,0 +1,10 @@
+### GET request to example server
+GET http://localhost:8080/api/menu/fetchByResId/95
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+
+
+
+
+###

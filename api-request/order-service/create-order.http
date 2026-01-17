@@ -1,0 +1,18 @@
+POST http://localhost:8080/api/order/create
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "restaurantId": 3,
+  "orderItems": [
+    {
+      "menuId": 1,
+      "quantity": 1
+    },
+    {
+      "menuId": 1,
+      "quantity": 1
+    }
+  ],
+  "totalAmount": 398
+}

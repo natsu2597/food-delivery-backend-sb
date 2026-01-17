@@ -1,0 +1,13 @@
+### GET request to example server
+POST http://localhost:8080/api/customization/create
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "name" : "Fanta",
+  "price" : "40",
+  "customisationType": "DRINKS"
+}
+
+
+###

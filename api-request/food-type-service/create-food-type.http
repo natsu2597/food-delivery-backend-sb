@@ -1,0 +1,12 @@
+### GET request to example server
+POST http://localhost:8080/api/foodType/create
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "name" : "Veg"
+
+}
+
+
+###

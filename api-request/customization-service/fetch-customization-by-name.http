@@ -1,0 +1,12 @@
+### GET request to example server
+GET http://localhost:8080/api/customization/fetchByName
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "name" : "Fanta"
+
+}
+
+
+###

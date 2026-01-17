@@ -1,0 +1,13 @@
+### POST request to register a user
+POST http://localhost:8080/api/auth/public/register
+Content-Type: application/json
+
+{
+  "username": "natsu",
+  "email": "atulrishi2597@gmail.com",
+  "roles": ["ROLE_USER"],
+  "password" : "password"
+
+}
+
+###

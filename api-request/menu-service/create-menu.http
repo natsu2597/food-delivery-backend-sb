@@ -1,0 +1,56 @@
+
+###
+# curl -X POST http://localhost:8080/api/menu/create 
+#  -F "name=Burger" 
+#  -F "price=199" 
+#  -F "description=Juicy Burger" 
+#  -F "categoryId=2" 
+#  -F "foodTypeId=17" 
+#  -F "restaurantId=95" 
+#  -F "imageUrl=@C:/Users/user/Downloads/gradient-abstract-background/burger1.jpg" 
+#  -F "imageUrl=@C:/Users/user/Downloads/gradient-abstract-background/burger2.jpg" 
+#  -F "imageUrl=@C:/Users/user/Downloads/gradient-abstract-background/burger3.jpg" 
+#  -H "Authorization: Bearer YOUR_TOKEN"
+POST http://localhost:8080/api/menu/create
+Authorization: Bearer {{token}}
+Content-Type: multipart/form-data; boundary=WebAppBoundary
+
+--WebAppBoundary
+Content-Disposition: form-data; name="name"
+
+Burger
+--WebAppBoundary
+Content-Disposition: form-data; name="price"
+
+199
+--WebAppBoundary
+Content-Disposition: form-data; name="description"
+
+Juicy Burger
+--WebAppBoundary
+Content-Disposition: form-data; name="categoryId"
+
+2
+--WebAppBoundary
+Content-Disposition: form-data; name="foodTypeId"
+
+17
+--WebAppBoundary
+Content-Disposition: form-data; name="restaurantId"
+
+95
+--WebAppBoundary
+Content-Disposition: form-data; name="imageUrl"; filename="burger1.jpg"
+
+< C:\Users\user\Downloads\gradient-abstract-background\burger1.jpg
+--WebAppBoundary
+Content-Disposition: form-data; name="imageUrl"; filename="burger2.jpg"
+
+< C:\Users\user\Downloads\gradient-abstract-background\burger2.jpg
+--WebAppBoundary
+Content-Disposition: form-data; name="imageUrl"; filename="burger3.jpg"
+
+< C:\Users\user\Downloads\gradient-abstract-background\burger3.jpg
+--WebAppBoundary--
+
+###

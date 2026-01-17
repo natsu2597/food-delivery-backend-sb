@@ -1,0 +1,11 @@
+### GET request to example server
+POST http://localhost:8080/api/category/create
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "name" : "Wraps"
+}
+
+
+###
